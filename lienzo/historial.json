@@ -1,10 +1,24 @@
 [
   {
+    "versionCode": 3,
+    "versionName": "1.2.0",
+    "fecha": "29 de noviembre de 2026",
+    "pesoMb": 402,
+    "url": "https://github.com/betoavila92389-oss/betoavila92389-oss.github.io/releases/download/lienzo-v1.2.0-3/lienzo-1.2.0-3.apk",
+    "notas": "El calendario de Adviento ya trae sus 31 videos: solo instala Lienzo y diciembre está listo.",
+    "cambios": [
+      "Los 31 videos navideños vienen dentro de la app: ya no hay que copiarlos aparte.",
+      "Mejor calidad: los videos que venían chicos se agrandaron con inteligencia artificial (Real-ESRGAN), con líneas limpias y sin manchas.",
+      "Si quieres, todavía puedes cambiar el video de cualquier día con «Importar videos de una carpeta».",
+      "La app pesa unos 400 MB por los videos: conviene bajarla con Wi-Fi."
+    ],
+    "correcciones": []
+  },
+  {
     "versionCode": 2,
     "versionName": "1.1.0",
     "fecha": "29 de noviembre de 2026",
     "pesoMb": 2,
-    "url": "https://github.com/betoavila92389-oss/betoavila92389-oss.github.io/releases/download/lienzo-v1.1.0-2/lienzo-1.1.0-2.apk",
     "notas": "Calendario de Adviento: del 1 al 31 de diciembre tu pantalla abre cada día un video navideño distinto.",
     "cambios": [
       "Calendario de Adviento: cada día de diciembre su propio fondo animado, con un tablero navideño, el número del día y cuánto falta para Navidad o Año Nuevo.",
