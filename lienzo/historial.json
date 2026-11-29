@@ -1,0 +1,18 @@
+[
+  {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "fecha": "28 de noviembre de 2026",
+    "pesoMb": 2,
+    "url": "https://github.com/betoavila92389-oss/betoavila92389-oss.github.io/releases/download/lienzo-v1.0.0-1/lienzo-1.0.0-1.apk",
+    "notas": "Primera versión de Lienzo: tus videos como fondo de pantalla, sin gastar de más batería.",
+    "cambios": [
+      "Elige un video de tu galería (o compártelo con Lienzo), recorta el pedazo que quieras y acomódalo en la pantalla con los dedos.",
+      "Tres calidades (Ahorro máximo, Equilibrada y Máxima) y tres velocidades, con lo que gasta de batería cada combinación.",
+      "El fondo se detiene solo cuando no se ve, y se queda quieto con el ahorro de energía o con poca batería (se cambia en Ajustes).",
+      "Tus fondos se guardan dentro de la app y cambias de uno a otro con un toque.",
+      "Botón «Actualizar»: cuando haya una versión nueva, Lienzo la baja y Android te pregunta si la instalas."
+    ],
+    "correcciones": []
+  }
+]
